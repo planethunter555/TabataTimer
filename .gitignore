@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+
+# Xcode
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+ExportOptions.plist
+
+# Swift Package Manager
+.build/
+Package.resolved
+
+# CocoaPods / Carthage
+Pods/
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/
+
+# Local generated design/export artifacts
+AppIconExports/
+IconConcepts/
+TabataTimer/Assets.xcassets/AppIcon.appiconset/old/
+
+# Local scratch files
+TabataTimer/ContentView_Current.swift
+TabataTimer/ContentView_Original.swift
+カウントダウン.mp3
